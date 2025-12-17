@@ -1,0 +1,11 @@
+target/
+*.iml
+.idea/
+.vscode/
+.DS_Store
+
+# Maven wrapper download cache (kept by Maven)
+.mvn/wrapper/maven-wrapper.jar
+
+# App data (dev)
+data/
